@@ -10,7 +10,7 @@ h1{
     text-decoration: underline;
     margin: 0;
 }
-a, p, h1, h2, h3, button{
+a, p, h1, h2, h3, button, input{
     font-family: "Playfair Display", serif;
 }
 .logo{
@@ -227,4 +227,28 @@ footer > div > nav{
     margin-bottom: 0;
     font-weight: 800;
     text-transform: uppercase;
+}
+.authorization{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.authorization > .fa-users-rectangle{
+    color: goldenrod;
+    font-size: 16px;
+}
+.authorization > a{
+    text-decoration: none;
+    color: maroon;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+.authorization > a:hover{
+    color: gold;
+}
+.evil_alpe{
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 40px;
 }
